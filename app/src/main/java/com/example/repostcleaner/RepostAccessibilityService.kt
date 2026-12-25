@@ -37,10 +37,11 @@ class RepostAccessibilityService : AccessibilityService() {
 
         val text = node.text?.toString()?.trim()
         val labels = listOf(
-            "Удалить репост",
-            "Remove repost",
-            "Remove Repost"
-        )
+    "Удалить репост",
+    "Удаление репоста",
+    "Remove repost",
+    "Remove Repost"
+)
 
         if (labels.any { it.equals(text, true) }) {
             return node
